@@ -152,13 +152,3 @@ The optimization problem is a per-order binary assignment over Standard, Economy
 
 - **Phase 1** assigns Economy orders by sorting eligible orders by cost savings while respecting the aggregate risk budget. Under uniform Economy dwell, this phase is LP-equivalent to the continuous relaxation of the cost-minimization subproblem, with an integrality gap bounded by one order at the risk-budget boundary.
 - **Phase 2** introduces Express upgrades only when needed to free risk budget for additional CO2-reducing Economy assignments. This phase is a heuristic and is mainly active in tight-constraint scenarios.
-
-## Notes for GitHub
-
-This repository is intended to track source code, documentation, notebooks, and lightweight configuration. The raw data, processed datasets, OSRM routing artifacts, trained binary models, virtual environment, and Python cache files are excluded because they are too large or reproducible.
-
-Before committing, check what Git will include:
-
-```powershell
-git status --short
-```
