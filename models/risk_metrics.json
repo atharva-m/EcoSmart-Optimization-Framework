@@ -1,0 +1,88 @@
+{
+  "model_type": "XGBRegressor",
+  "features": [
+    "distance_km",
+    "product_weight_g",
+    "route_frequency",
+    "corridor_mean_weekly_volume",
+    "rainfall_day_of_mm",
+    "rainfall_3day_mm",
+    "rainfall_7day_mm",
+    "max_wind_day_of_ms",
+    "mean_temp_day_of_c",
+    "mean_humidity_day_of_pct"
+  ],
+  "target": "total_delivery_time_days",
+  "training_date": "2026-03-28T01:22:10.501637",
+  "model_params": {
+    "n_estimators": 200,
+    "max_depth": 5,
+    "learning_rate": 0.1,
+    "min_child_weight": 20,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "random_state": 42,
+    "verbosity": 0,
+    "tree_method": "hist",
+    "objective": "reg:squarederror"
+  },
+  "n_samples_train": 87383,
+  "n_samples_test": 21846,
+  "target_mean": 12.242338126355673,
+  "target_median": 10.161064814814814,
+  "target_std": 8.308240692655913,
+  "train_mae": 4.715167296518083,
+  "train_rmse": 6.74453482613652,
+  "train_r2": 0.3411102033047666,
+  "test_mae": 4.907227349318078,
+  "test_rmse": 7.021407564700378,
+  "test_r2": 0.28525466913540454,
+  "r2_gap": 0.055855534169362064,
+  "residual_mean": 0.02513895539708308,
+  "residual_std": 7.021523268527868,
+  "pct_within_3_days": 0.41650645427080474,
+  "pct_within_5_days": 0.6524764258903232,
+  "pct_within_7_days": 0.7961182825231163,
+  "feature_importance": [
+    {
+      "feature": "distance_km",
+      "importance": 0.4321504831314087
+    },
+    {
+      "feature": "corridor_mean_weekly_volume",
+      "importance": 0.23869797587394714
+    },
+    {
+      "feature": "product_weight_g",
+      "importance": 0.05673791095614433
+    },
+    {
+      "feature": "route_frequency",
+      "importance": 0.05652152746915817
+    },
+    {
+      "feature": "rainfall_3day_mm",
+      "importance": 0.04081615433096886
+    },
+    {
+      "feature": "rainfall_7day_mm",
+      "importance": 0.03967476636171341
+    },
+    {
+      "feature": "mean_temp_day_of_c",
+      "importance": 0.03674744814634323
+    },
+    {
+      "feature": "max_wind_day_of_ms",
+      "importance": 0.03489574044942856
+    },
+    {
+      "feature": "mean_humidity_day_of_pct",
+      "importance": 0.03273280709981918
+    },
+    {
+      "feature": "rainfall_day_of_mm",
+      "importance": 0.031025223433971405
+    }
+  ]
+}
